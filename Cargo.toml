@@ -16,7 +16,7 @@ rust-version = "1.88"
 [dependencies]
 actix-http = "3"
 actix-router = "0.5"
-actix-web = "4"
+actix-web = { version = "4", default-features = false }
 derive_more = { version = "2.0", features = ["as_ref", "deref", "deref_mut", "display", "from"] }
 futures = "0.3"
 garde = { version = "0.23", features = ["derive", "serde"] }
